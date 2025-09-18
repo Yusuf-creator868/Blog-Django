@@ -1,0 +1,53 @@
+[
+    {
+        "title": "My updated post",
+        "content": "My first updated post!\r\n\r\n This is exciting!",
+        "user_id": 6
+    },
+    {
+        "title": "My second updated post",
+        "content": "This post from different user!",
+        "user_id": 7
+    },
+    {
+        "title": "My third updated post",
+        "content": "Acdcdsvs d v vdsv ",
+        "user_id": 8
+    },
+    {
+        "title": "My third updated post",
+        "content": "Acdccvscv ",
+        "user_id": 9
+    },
+    {
+        "title": "My third updated post",
+        "content": "Acdcdsvs ds dsv vdsv ",
+        "user_id": 11
+    },
+    {
+        "title": "My third updated post",
+        "content": "Acdcdsvs dsvc ",
+        "user_id": 12
+    },
+    {
+        "title": "My third updated post",
+        "content": "Accv vdsv ",
+        "user_id": 11
+    },
+    {
+        "title": "My third updated post",
+        "content": "Acdcdsv vdsv ",
+        "user_id": 6
+    },
+    {
+        "title": "My third updated post",
+        "content": "Acdcdcsvdsv vdsv ",
+        "user_id": 12
+    },
+    {
+        "title": "My third updated post",
+        "content": "Acdcdsc svdsv vdsv ",
+        "user_id": 7
+    }
+  
+]
